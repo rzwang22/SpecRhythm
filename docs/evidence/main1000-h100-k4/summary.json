@@ -1,0 +1,65 @@
+{
+  "by_task": [
+    {
+      "accepted_tokens": 75667,
+      "completed": 300,
+      "defined_rates": 300,
+      "mean_request_acceptance": 0.39239484161746424,
+      "missing": 0,
+      "no_proposals": 0,
+      "proposed_tokens": 199018,
+      "requests": 300,
+      "task_class": "chat",
+      "token_acceptance": 0.3802017907927926
+    },
+    {
+      "accepted_tokens": 124651,
+      "completed": 300,
+      "defined_rates": 300,
+      "mean_request_acceptance": 0.6259498734991109,
+      "missing": 0,
+      "no_proposals": 0,
+      "proposed_tokens": 200633,
+      "requests": 300,
+      "task_class": "code",
+      "token_acceptance": 0.6212886215129116
+    },
+    {
+      "accepted_tokens": 16827,
+      "completed": 200,
+      "defined_rates": 200,
+      "mean_request_acceptance": 0.3781223025768217,
+      "missing": 0,
+      "no_proposals": 0,
+      "proposed_tokens": 45610,
+      "requests": 200,
+      "task_class": "summarization",
+      "token_acceptance": 0.36893225169918875
+    },
+    {
+      "accepted_tokens": 45769,
+      "completed": 200,
+      "defined_rates": 200,
+      "mean_request_acceptance": 0.7423577882832302,
+      "missing": 0,
+      "no_proposals": 0,
+      "proposed_tokens": 62407,
+      "requests": 200,
+      "task_class": "reasoning",
+      "token_acceptance": 0.7333952921947858
+    },
+    {
+      "accepted_tokens": 262914,
+      "completed": 1000,
+      "defined_rates": 1000,
+      "mean_request_acceptance": 0.529599432706983,
+      "missing": 0,
+      "no_proposals": 0,
+      "proposed_tokens": 507668,
+      "requests": 1000,
+      "task_class": "overall",
+      "token_acceptance": 0.5178857048307162
+    }
+  ],
+  "complete": true
+}

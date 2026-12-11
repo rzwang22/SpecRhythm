@@ -1,0 +1,2 @@
+# Preserve the exact CSV bytes written by the experiment runner.
+*.csv -text whitespace=cr-at-eol
