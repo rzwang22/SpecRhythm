@@ -1,0 +1,110 @@
+{
+  "draft": {
+    "configured_revision": null,
+    "metadata_file_sha256": {
+      "config.json": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "path": "/data3/rzwang/models/Qwen/Qwen3-0.6B",
+    "resolved_revision": "local-metadata-sha256:181a4b010a067cffdb0c81ab3112ee81169a6e570a76663417fa4aa69b70211a",
+    "weights": {
+      "model.safetensors": [
+        1503300328,
+        1796905804203290519
+      ]
+    }
+  },
+  "dtype": "bfloat16",
+  "eos": [
+    151643,
+    151645
+  ],
+  "k": 4,
+  "main_sha256": "19979cc335b48a2a5c2d64e2a18c29b0b523d9a970733f4c6744eb5cea4779ef",
+  "source": "transformers-greedy-serial-v1",
+  "target": {
+    "configured_revision": null,
+    "metadata_file_sha256": {
+      "config.json": "97e295b63283935788fac5e4f8860862a56d4089538cafc93f0431f2ebe483bb",
+      "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    "path": "/data3/rzwang/models/Qwen/Qwen3-32B",
+    "resolved_revision": "local-metadata-sha256:c01a677de22157159683d6706ab908fdf7aaef16ac13cbe8911b1279d69a26d4",
+    "weights": {
+      "model-00001-of-00017.safetensors": [
+        3957109648,
+        1796906027820482751
+      ],
+      "model-00002-of-00017.safetensors": [
+        3900791760,
+        1796906021453032695
+      ],
+      "model-00003-of-00017.safetensors": [
+        3900791760,
+        1796906010084025764
+      ],
+      "model-00004-of-00017.safetensors": [
+        3900791800,
+        1796906039166513752
+      ],
+      "model-00005-of-00017.safetensors": [
+        3900791800,
+        1796906020239138038
+      ],
+      "model-00006-of-00017.safetensors": [
+        3900791800,
+        1796906026057634553
+      ],
+      "model-00007-of-00017.safetensors": [
+        3900791800,
+        1796906024316784808
+      ],
+      "model-00008-of-00017.safetensors": [
+        3900791800,
+        1796906153761447653
+      ],
+      "model-00009-of-00017.safetensors": [
+        3900791800,
+        1796906342053885464
+      ],
+      "model-00010-of-00017.safetensors": [
+        3900791800,
+        1796906365454487700
+      ],
+      "model-00011-of-00017.safetensors": [
+        3900791800,
+        1796906366111448907
+      ],
+      "model-00012-of-00017.safetensors": [
+        3900791800,
+        1796906368325318373
+      ],
+      "model-00013-of-00017.safetensors": [
+        3900791800,
+        1796906362246677451
+      ],
+      "model-00014-of-00017.safetensors": [
+        3900791800,
+        1796906367199384725
+      ],
+      "model-00015-of-00017.safetensors": [
+        3900791800,
+        1796906372565069149
+      ],
+      "model-00016-of-00017.safetensors": [
+        3900791800,
+        1796906395292749985
+      ],
+      "model-00017-of-00017.safetensors": [
+        3055341992,
+        1796906424513094168
+      ]
+    }
+  },
+  "torch": "2.7.1+cu126",
+  "transformers": "4.56.2"
+}
